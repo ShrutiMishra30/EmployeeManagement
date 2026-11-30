@@ -55,5 +55,5 @@ stages:
       inputs:
         azureSubscription: 'ShrutiServiceConnection'
         appType: 'webApp'
-        appName: 'ShriiWebApp'
+        appName: 'ShriiWebApp1111'
         package: '$(System.ArtifactsDirectory)/drop'
